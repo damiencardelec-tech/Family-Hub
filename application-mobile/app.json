@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "FAMILY HUB",
+    "slug": "family-hub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "familyhub",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "fr.familyhub.app"
+    },
+    "android": {
+      "package": "fr.familyhub.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
