@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "FAMILY HUB",
@@ -15,6 +16,11 @@
     },
     "web": {
       "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "85b51219-8c66-456a-bfa5-9ac287a97b1d"
+      }
     }
   }
 }
