@@ -1,0 +1,11 @@
+name: Build FAMILY HUB
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    type: build
+    params:
+      platform: all
+      profile: preview
